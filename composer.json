@@ -1,0 +1,21 @@
+{
+    "name": "vendor-name/my-php-project",
+    "authors": [
+        {
+            "name": "Tiago Sartor",
+            "email": "contact@tiagosartor.dev"
+        }
+    ],
+    "require": {
+        "php": "8.4.*"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "core\\": "./mvc/core",
+            "controllers\\": "./mvc/controllers",
+            "models\\": "./mvc/models"
+        }
+    }
+}
